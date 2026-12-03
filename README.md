@@ -18,6 +18,7 @@
 | 02 | imply | /ɪmˈplaɪ/ | 没有直接说，但是暗示 | [episodes/02-imply/02-imply.mp4](episodes/02-imply/02-imply.mp4) |
 | 03 | notion | /ˈnoʊʃən/ | 脑中的一个想法、概念 | [episodes/03-notion/03-notion.mp4](episodes/03-notion/03-notion.mp4) |
 | 04 | obtain | /əbˈteɪn/ | 经过一个过程获得 | [episodes/04-obtain/04-obtain.mp4](episodes/04-obtain/04-obtain.mp4) |
+| 05 | perceive | /pərˈsiːv/ | 感知并理解 | [episodes/05-perceive/05-perceive.mp4](episodes/05-perceive/05-perceive.mp4) |
 
 ## 目录结构
 
@@ -28,7 +29,8 @@ english-words-video/
     ├── 01-identity/01-identity.mp4
     ├── 02-imply/02-imply.mp4
     ├── 03-notion/03-notion.mp4
-    └── 04-obtain/04-obtain.mp4
+    ├── 04-obtain/04-obtain.mp4
+    └── 05-perceive/05-perceive.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
