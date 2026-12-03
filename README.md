@@ -21,6 +21,7 @@
 | 05 | perceive | /pərˈsiːv/ | 感知并理解 | [episodes/05-perceive/05-perceive.mp4](episodes/05-perceive/05-perceive.mp4) |
 | 06 | priority | /praɪˈɔːrəti/ | 最重要、最优先的事情 | [episodes/06-priority/06-priority.mp4](episodes/06-priority/06-priority.mp4) |
 | 07 | recommend | /ˌrekəˈmend/ | 认为好，然后建议别人 | [episodes/07-recommend/07-recommend.mp4](episodes/07-recommend/07-recommend.mp4) |
+| 08 | refer | /rɪˈfɜːr/ | 指向、提到、参考 | [episodes/08-refer/08-refer.mp4](episodes/08-refer/08-refer.mp4) |
 
 ## 目录结构
 
@@ -34,7 +35,8 @@ english-words-video/
     ├── 04-obtain/04-obtain.mp4
     ├── 05-perceive/05-perceive.mp4
     ├── 06-priority/06-priority.mp4
-    └── 07-recommend/07-recommend.mp4
+    ├── 07-recommend/07-recommend.mp4
+    └── 08-refer/08-refer.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
