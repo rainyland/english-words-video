@@ -1,0 +1,32 @@
+# 英语直觉训练 · 单词短视频系列
+
+抖音账号「Rainy」发布的四六级单词直觉训练竖屏短视频存档。
+方法：英文 → 画面 → 概念，先让单词在脑子里形成画面，而不是记中文标签。
+
+## 成片规格
+
+- 比例：9:16 竖屏，720×1280
+- 时长：约 15 秒
+- 形式：同一扁平风 IP 女生口播 + 后期词卡 / 气泡 / 字幕叠加
+- 基底画面由 AI 生成（不含文字），词卡、气泡文案、字幕均为后期叠加
+
+## 剧集目录
+
+| 期号 | 单词 | 音标 | 核心感觉 | 成片 |
+| --- | --- | --- | --- | --- |
+| 01 | identity | /aɪˈdentəti/ | 定义一个人的东西 | [episodes/01-identity/01-identity.mp4](episodes/01-identity/01-identity.mp4) |
+| 02 | imply | /ɪmˈplaɪ/ | 没有直接说，但是暗示 | [episodes/02-imply/02-imply.mp4](episodes/02-imply/02-imply.mp4) |
+| 03 | notion | /ˈnoʊʃən/ | 脑中的一个想法、概念 | [episodes/03-notion/03-notion.mp4](episodes/03-notion/03-notion.mp4) |
+
+## 目录结构
+
+```
+english-words-video/
+├── README.md
+└── episodes/
+    ├── 01-identity/01-identity.mp4
+    ├── 02-imply/02-imply.mp4
+    └── 03-notion/03-notion.mp4
+```
+
+后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
