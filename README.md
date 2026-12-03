@@ -6,7 +6,7 @@
 ## 成片规格
 
 - 比例：9:16 竖屏，720×1280
-- 时长：约 15 秒
+- 时长：跟随旁白，约 9–15 秒
 - 形式：同一扁平风 IP 女生口播 + 后期词卡 / 气泡 / 字幕叠加
 - 基底画面由 AI 生成（不含文字），词卡、气泡文案、字幕均为后期叠加
 
@@ -17,6 +17,7 @@
 | 01 | identity | /aɪˈdentəti/ | 定义一个人的东西 | [episodes/01-identity/01-identity.mp4](episodes/01-identity/01-identity.mp4) |
 | 02 | imply | /ɪmˈplaɪ/ | 没有直接说，但是暗示 | [episodes/02-imply/02-imply.mp4](episodes/02-imply/02-imply.mp4) |
 | 03 | notion | /ˈnoʊʃən/ | 脑中的一个想法、概念 | [episodes/03-notion/03-notion.mp4](episodes/03-notion/03-notion.mp4) |
+| 04 | obtain | /əbˈteɪn/ | 经过一个过程获得 | [episodes/04-obtain/04-obtain.mp4](episodes/04-obtain/04-obtain.mp4) |
 
 ## 目录结构
 
@@ -26,7 +27,8 @@ english-words-video/
 └── episodes/
     ├── 01-identity/01-identity.mp4
     ├── 02-imply/02-imply.mp4
-    └── 03-notion/03-notion.mp4
+    ├── 03-notion/03-notion.mp4
+    └── 04-obtain/04-obtain.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
