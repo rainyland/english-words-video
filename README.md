@@ -20,6 +20,7 @@
 | 04 | obtain | /əbˈteɪn/ | 经过一个过程获得 | [episodes/04-obtain/04-obtain.mp4](episodes/04-obtain/04-obtain.mp4) |
 | 05 | perceive | /pərˈsiːv/ | 感知并理解 | [episodes/05-perceive/05-perceive.mp4](episodes/05-perceive/05-perceive.mp4) |
 | 06 | priority | /praɪˈɔːrəti/ | 最重要、最优先的事情 | [episodes/06-priority/06-priority.mp4](episodes/06-priority/06-priority.mp4) |
+| 07 | recommend | /ˌrekəˈmend/ | 认为好，然后建议别人 | [episodes/07-recommend/07-recommend.mp4](episodes/07-recommend/07-recommend.mp4) |
 
 ## 目录结构
 
@@ -32,7 +33,8 @@ english-words-video/
     ├── 03-notion/03-notion.mp4
     ├── 04-obtain/04-obtain.mp4
     ├── 05-perceive/05-perceive.mp4
-    └── 06-priority/06-priority.mp4
+    ├── 06-priority/06-priority.mp4
+    └── 07-recommend/07-recommend.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
