@@ -26,6 +26,7 @@
 | 10 | rely | /rɪˈlaɪ/ | 相信并依靠 | [episodes/10-rely/10-rely.mp4](episodes/10-rely/10-rely.mp4) |
 | 11 | significant | /sɪɡˈnɪfɪkənt/ | 重要的、明显的 | [episodes/11-significant/11-significant.mp4](episodes/11-significant/11-significant.mp4) |
 | 12 | strategy | /ˈstrætədʒi/ | 为了目标设计的方法 | [episodes/12-strategy/12-strategy.mp4](episodes/12-strategy/12-strategy.mp4) |
+| 13 | sufficient | /səˈfɪʃənt/ | 达到需要的标准 | [episodes/13-sufficient/13-sufficient.mp4](episodes/13-sufficient/13-sufficient.mp4) |
 
 ## 目录结构
 
@@ -44,7 +45,8 @@ english-words-video/
     ├── 09-relate/09-relate.mp4
     ├── 10-rely/10-rely.mp4
     ├── 11-significant/11-significant.mp4
-    └── 12-strategy/12-strategy.mp4
+    ├── 12-strategy/12-strategy.mp4
+    └── 13-sufficient/13-sufficient.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
