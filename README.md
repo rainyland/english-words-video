@@ -24,6 +24,7 @@
 | 08 | refer | /rɪˈfɜːr/ | 指向、提到、参考 | [episodes/08-refer/08-refer.mp4](episodes/08-refer/08-refer.mp4) |
 | 09 | relate | /rɪˈleɪt/ | 建立联系 | [episodes/09-relate/09-relate.mp4](episodes/09-relate/09-relate.mp4) |
 | 10 | rely | /rɪˈlaɪ/ | 相信并依靠 | [episodes/10-rely/10-rely.mp4](episodes/10-rely/10-rely.mp4) |
+| 11 | significant | /sɪɡˈnɪfɪkənt/ | 重要的、明显的 | [episodes/11-significant/11-significant.mp4](episodes/11-significant/11-significant.mp4) |
 
 ## 目录结构
 
@@ -40,7 +41,8 @@ english-words-video/
     ├── 07-recommend/07-recommend.mp4
     ├── 08-refer/08-refer.mp4
     ├── 09-relate/09-relate.mp4
-    └── 10-rely/10-rely.mp4
+    ├── 10-rely/10-rely.mp4
+    └── 11-significant/11-significant.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
