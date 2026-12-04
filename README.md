@@ -30,6 +30,7 @@
 | 14 | tend | /tend/ | 往某方向发展 | [episodes/14-tend/14-tend.mp4](episodes/14-tend/14-tend.mp4) |
 | 15 | transfer | /trænsˈfɜːr/ | 从一个地方转移到另一个地方 | [episodes/15-transfer/15-transfer.mp4](episodes/15-transfer/15-transfer.mp4) |
 | 16 | vary | /ˈveri/ | 彼此不同、存在变化 | [episodes/16-vary/16-vary.mp4](episodes/16-vary/16-vary.mp4) |
+| 17 | verify | /ˈverɪfaɪ/ | 检查并确认真假 | [episodes/17-verify/17-verify.mp4](episodes/17-verify/17-verify.mp4) |
 
 ## 目录结构
 
@@ -52,7 +53,8 @@ english-words-video/
     ├── 13-sufficient/13-sufficient.mp4
     ├── 14-tend/14-tend.mp4
     ├── 15-transfer/15-transfer.mp4
-    └── 16-vary/16-vary.mp4
+    ├── 16-vary/16-vary.mp4
+    └── 17-verify/17-verify.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
