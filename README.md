@@ -33,6 +33,7 @@
 | 17 | verify | /ˈverɪfaɪ/ | 检查并确认真假 | [episodes/17-verify/17-verify.mp4](episodes/17-verify/17-verify.mp4) |
 | 18 | version | /ˈvɜːrʒən/ | 同一个东西的不同形式 | [episodes/18-version/18-version.mp4](episodes/18-version/18-version.mp4) |
 | 19 | whereas | /ˌwerˈæz/ | 对比两个不同情况 | [episodes/19-whereas/19-whereas.mp4](episodes/19-whereas/19-whereas.mp4) |
+| 20 | welfare | /ˈwelfer/ | 社会提供医疗教育等帮助改善生活 | [episodes/20-welfare/20-welfare.mp4](episodes/20-welfare/20-welfare.mp4) |
 
 ## 目录结构
 
@@ -58,7 +59,8 @@ english-words-video/
     ├── 16-vary/16-vary.mp4
     ├── 17-verify/17-verify.mp4
     ├── 18-version/18-version.mp4
-    └── 19-whereas/19-whereas.mp4
+    ├── 19-whereas/19-whereas.mp4
+    └── 20-welfare/20-welfare.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
