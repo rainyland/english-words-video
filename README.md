@@ -36,7 +36,7 @@
 | 18 | version | /ˈvɜːrʒən/ | 同一个东西的不同形式 | [episodes/18-version/18-version.mp4](episodes/18-version/18-version.mp4) |
 | 19 | whereas | /ˌwerˈæz/ | 对比两个不同情况 | [episodes/19-whereas/19-whereas.mp4](episodes/19-whereas/19-whereas.mp4) |
 | 20 | welfare | /ˈwelfer/ | 社会提供医疗教育等帮助改善生活 | [episodes/20-welfare/20-welfare.mp4](episodes/20-welfare/20-welfare.mp4) |
-| 21 | account | /əˈkaʊnt/ | 账户；对一件事的说明 | 待补档（成片待从抖音后台取回或重做） |
+| 21 | account | /əˈkaʊnt/ | 账户；对一件事的说明 | [episodes/21-account/21-account.mp4](episodes/21-account/21-account.mp4) |
 | 22 | benefit | /ˈbenɪfɪt/ | 从某件事情里得到好处 | [episodes/22-benefit/22-benefit.mp4](episodes/22-benefit/22-benefit.mp4) |
 | 23 | challenge | /ˈtʃælɪndʒ/ | 摆在面前、需要面对的难题 | [episodes/23-challenge/23-challenge.mp4](episodes/23-challenge/23-challenge.mp4) |
 | 24 | impact | /ˈɪmpækt/ | 撞过来的力量与它留下的影响 | [episodes/24-impact/24-impact.mp4](episodes/24-impact/24-impact.mp4) |
