@@ -3,6 +3,8 @@
 抖音账号「Rainy」发布的四六级单词直觉训练竖屏短视频存档。
 方法：英文 → 画面 → 概念，先让单词在脑子里形成画面，而不是记中文标签。
 
+完整制作流程、固定口径、省额度规则与优化方案见 [docs/制作方法SOP.md](docs/制作方法SOP.md)。
+
 ## 成片规格
 
 - 比例：9:16 竖屏，720×1280
@@ -34,6 +36,7 @@
 | 18 | version | /ˈvɜːrʒən/ | 同一个东西的不同形式 | [episodes/18-version/18-version.mp4](episodes/18-version/18-version.mp4) |
 | 19 | whereas | /ˌwerˈæz/ | 对比两个不同情况 | [episodes/19-whereas/19-whereas.mp4](episodes/19-whereas/19-whereas.mp4) |
 | 20 | welfare | /ˈwelfer/ | 社会提供医疗教育等帮助改善生活 | [episodes/20-welfare/20-welfare.mp4](episodes/20-welfare/20-welfare.mp4) |
+| 22 | benefit | /ˈbenɪfɪt/ | 从某件事情里得到好处 | [episodes/22-benefit/22-benefit.mp4](episodes/22-benefit/22-benefit.mp4) |
 
 ## 目录结构
 
@@ -60,7 +63,8 @@ english-words-video/
     ├── 17-verify/17-verify.mp4
     ├── 18-version/18-version.mp4
     ├── 19-whereas/19-whereas.mp4
-    └── 20-welfare/20-welfare.mp4
+    ├── 20-welfare/20-welfare.mp4
+    └── 22-benefit/22-benefit.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
