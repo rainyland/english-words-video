@@ -38,6 +38,7 @@
 | 20 | welfare | /ˈwelfer/ | 社会提供医疗教育等帮助改善生活 | [episodes/20-welfare/20-welfare.mp4](episodes/20-welfare/20-welfare.mp4) |
 | 22 | benefit | /ˈbenɪfɪt/ | 从某件事情里得到好处 | [episodes/22-benefit/22-benefit.mp4](episodes/22-benefit/22-benefit.mp4) |
 | 23 | challenge | /ˈtʃælɪndʒ/ | 摆在面前、需要面对的难题 | [episodes/23-challenge/23-challenge.mp4](episodes/23-challenge/23-challenge.mp4) |
+| 24 | impact | /ˈɪmpækt/ | 撞过来的力量与它留下的影响 | [episodes/24-impact/24-impact.mp4](episodes/24-impact/24-impact.mp4) |
 
 ## 目录结构
 
@@ -66,7 +67,8 @@ english-words-video/
     ├── 19-whereas/19-whereas.mp4
     ├── 20-welfare/20-welfare.mp4
     ├── 22-benefit/22-benefit.mp4
-    └── 23-challenge/23-challenge.mp4
+    ├── 23-challenge/23-challenge.mp4
+    └── 24-impact/24-impact.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
