@@ -41,6 +41,7 @@
 | 23 | challenge | /ˈtʃælɪndʒ/ | 摆在面前、需要面对的难题 | [episodes/23-challenge/23-challenge.mp4](episodes/23-challenge/23-challenge.mp4) |
 | 24 | impact | /ˈɪmpækt/ | 撞过来的力量与它留下的影响 | [episodes/24-impact/24-impact.mp4](episodes/24-impact/24-impact.mp4) |
 | 25 | apply | /əˈplaɪ/ | 把一个东西放到另一个地方、递上去用上去 | [episodes/25-apply/25-apply.mp4](episodes/25-apply/25-apply.mp4) |
+| 26 | focus | /ˈfoʊkəs/ | 把注意力集中到一个目标上、不散开 | [episodes/26-focus/26-focus.mp4](episodes/26-focus/26-focus.mp4) |
 
 ## 目录结构
 
@@ -71,7 +72,8 @@ english-words-video/
     ├── 22-benefit/22-benefit.mp4
     ├── 23-challenge/23-challenge.mp4
     ├── 24-impact/24-impact.mp4
-    └── 25-apply/25-apply.mp4
+    ├── 25-apply/25-apply.mp4
+    └── 26-focus/26-focus.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
