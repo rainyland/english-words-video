@@ -50,6 +50,7 @@
 | 32 | tend | /tend/ | 慢慢往某个方向倾斜、带有某种倾向 | [episodes/32-tend/32-tend.mp4](episodes/32-tend/32-tend.mp4) |
 | 33 | resource | /rɪˈsɔːrs/ | 可以拿来使用、支持事情的东西 | [episodes/33-resource/33-resource.mp4](episodes/33-resource/33-resource.mp4) |
 | 34 | launch | /lɔːntʃ/ | 正式推出、发射出去 | [episodes/34-launch/34-launch.mp4](episodes/34-launch/34-launch.mp4) |
+| 35 | conduct | /kənˈdʌkt/ | 按计划把一项活动进行下去 | [episodes/35-conduct/35-conduct.mp4](episodes/35-conduct/35-conduct.mp4) |
 
 ## 目录结构
 
@@ -89,7 +90,8 @@ english-words-video/
     ├── 31-shift/31-shift.mp4
     ├── 32-tend/32-tend.mp4
     ├── 33-resource/33-resource.mp4
-    └── 34-launch/34-launch.mp4
+    ├── 34-launch/34-launch.mp4
+    └── 35-conduct/35-conduct.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
