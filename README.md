@@ -48,6 +48,7 @@
 | 30 | access | /ˈækses/ | 获得进入 / 使用的通道 | [episodes/30-access/30-access.mp4](episodes/30-access/30-access.mp4) |
 | 31 | shift | /ʃɪft/ | 位置 / 状态 / 重心发生转移 | [episodes/31-shift/31-shift.mp4](episodes/31-shift/31-shift.mp4) |
 | 32 | tend | /tend/ | 慢慢往某个方向倾斜、带有某种倾向 | [episodes/32-tend/32-tend.mp4](episodes/32-tend/32-tend.mp4) |
+| 33 | resource | /rɪˈsɔːrs/ | 可以拿来使用、支持事情的东西 | [episodes/33-resource/33-resource.mp4](episodes/33-resource/33-resource.mp4) |
 
 ## 目录结构
 
@@ -85,7 +86,8 @@ english-words-video/
     ├── 29-promote/29-promote.mp4
     ├── 30-access/30-access.mp4
     ├── 31-shift/31-shift.mp4
-    └── 32-tend/32-tend.mp4
+    ├── 32-tend/32-tend.mp4
+    └── 33-resource/33-resource.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
