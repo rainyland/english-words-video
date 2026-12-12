@@ -44,6 +44,7 @@
 | 26 | focus | /ˈfoʊkəs/ | 把注意力集中到一个目标上、不散开 | [episodes/26-focus/26-focus.mp4](episodes/26-focus/26-focus.mp4) |
 | 27 | involve | /ɪnˈvɑːlv/ | 被卷入其中、成为其中一部分 | [episodes/27-involve/27-involve.mp4](episodes/27-involve/27-involve.mp4) |
 | 28 | potential | /pəˈtenʃəl/ | 现在还没实现，但未来能发展出来的可能 | [episodes/28-potential/28-potential.mp4](episodes/28-potential/28-potential.mp4) |
+| 29 | promote | /prəˈmoʊt/ | 从下面往上推，让它更高、被更多人看到 | [episodes/29-promote/29-promote.mp4](episodes/29-promote/29-promote.mp4) |
 
 ## 目录结构
 
@@ -77,7 +78,8 @@ english-words-video/
     ├── 25-apply/25-apply.mp4
     ├── 26-focus/26-focus.mp4
     ├── 27-involve/27-involve.mp4
-    └── 28-potential/28-potential.mp4
+    ├── 28-potential/28-potential.mp4
+    └── 29-promote/29-promote.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
