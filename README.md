@@ -53,6 +53,7 @@
 | 35 | conduct | /kənˈdʌkt/ | 按计划把一项活动进行下去 | [episodes/35-conduct/35-conduct.mp4](episodes/35-conduct/35-conduct.mp4) |
 | 36 | current | /ˈkɜːrnt/ | 正在流动、正在进行的 | [episodes/36-current/36-current.mp4](episodes/36-current/36-current.mp4) |
 | 37 | debate | /dɪˈbeɪt/ | 双方围绕一个问题来回讨论 | [episodes/37-debate/37-debate.mp4](episodes/37-debate/37-debate.mp4) |
+| 38 | despite | /dɪˈspaɪt/ | 尽管有……，后面的事情还是发生 | [episodes/38-despite/38-despite.mp4](episodes/38-despite/38-despite.mp4) |
 
 ## 目录结构
 
@@ -95,7 +96,8 @@ english-words-video/
     ├── 34-launch/34-launch.mp4
     ├── 35-conduct/35-conduct.mp4
     ├── 36-current/36-current.mp4
-    └── 37-debate/37-debate.mp4
+    ├── 37-debate/37-debate.mp4
+    └── 38-despite/38-despite.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
