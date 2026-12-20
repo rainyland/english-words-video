@@ -8,6 +8,7 @@
 41 期起新稿的文案 / 信息层模板口径（前 3 秒、封面、标题、标签、收藏钩子、合集、评论接口）见 [docs/41期起新模板口径.md](docs/41期起新模板口径.md)；27–39 旧稿沿用 SOP 不动。
 
 DeepSeek 第二意见（冷启动遗漏点、优先级 P0/P1/P2、合规红线）见 [docs/DeepSeek第二意见-冷启动优化.md](docs/DeepSeek第二意见-冷启动优化.md)。
+复盘数据、具象/抽象分级与旧稿处理见 [docs/41期起引流优化建议.md](docs/41期起引流优化建议.md)。
 
 ## 成片规格
 
@@ -87,6 +88,7 @@ english-words-video/
     ├── 18-version/18-version.mp4
     ├── 19-whereas/19-whereas.mp4
     ├── 20-welfare/20-welfare.mp4
+    ├── 21-account/21-account.mp4
     ├── 22-benefit/22-benefit.mp4
     ├── 23-challenge/23-challenge.mp4
     ├── 24-impact/24-impact.mp4
