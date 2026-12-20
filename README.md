@@ -5,6 +5,10 @@
 
 完整制作流程、固定口径、省额度规则与优化方案见 [docs/制作方法SOP.md](docs/制作方法SOP.md)。
 
+41 期起新稿的文案 / 信息层模板口径（前 3 秒、封面、标题、标签、收藏钩子、合集、评论接口）见 [docs/41期起新模板口径.md](docs/41期起新模板口径.md)；27–39 旧稿沿用 SOP 不动。
+
+DeepSeek 第二意见（冷启动遗漏点、优先级 P0/P1/P2、合规红线）见 [docs/DeepSeek第二意见-冷启动优化.md](docs/DeepSeek第二意见-冷启动优化.md)。
+
 ## 成片规格
 
 - 比例：9:16 竖屏，720×1280
@@ -55,6 +59,7 @@
 | 37 | debate | /dɪˈbeɪt/ | 双方围绕一个问题来回讨论 | [episodes/37-debate/37-debate.mp4](episodes/37-debate/37-debate.mp4) |
 | 38 | despite | /dɪˈspaɪt/ | 尽管有……，后面的事情还是发生 | [episodes/38-despite/38-despite.mp4](episodes/38-despite/38-despite.mp4) |
 | 39 | determine | /dɪˈtɜːrmɪn/ | 经过判断，把事情确定下来 | [episodes/39-determine/39-determine.mp4](episodes/39-determine/39-determine.mp4) |
+| 40 | opportunity | /ˌɑːpərˈtuːnəti/ | 一个可以抓住的机会窗口 | [episodes/40-opportunity/40-opportunity.mp4](episodes/40-opportunity/40-opportunity.mp4) |
 
 ## 目录结构
 
@@ -99,7 +104,8 @@ english-words-video/
     ├── 36-current/36-current.mp4
     ├── 37-debate/37-debate.mp4
     ├── 38-despite/38-despite.mp4
-    └── 39-determine/39-determine.mp4
+    ├── 39-determine/39-determine.mp4
+    └── 40-opportunity/40-opportunity.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
