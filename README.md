@@ -56,6 +56,7 @@
 | 38 | despite | /dɪˈspaɪt/ | 尽管有……，后面的事情还是发生 | [episodes/38-despite/38-despite.mp4](episodes/38-despite/38-despite.mp4) |
 | 39 | determine | /dɪˈtɜːrmɪn/ | 经过判断，把事情确定下来 | [episodes/39-determine/39-determine.mp4](episodes/39-determine/39-determine.mp4) |
 | 40 | opportunity | /ˌɑːpərˈtuːnəti/ | 一个可以抓住的机会窗口 | [episodes/40-opportunity/40-opportunity.mp4](episodes/40-opportunity/40-opportunity.mp4) |
+| 41 | approach | /əˈproʊtʃ/ | 走近、接近 | [episodes/41-approach/41-approach.mp4](episodes/41-approach/41-approach.mp4) |
 
 ## 目录结构
 
@@ -102,7 +103,8 @@ english-words-video/
     ├── 37-debate/37-debate.mp4
     ├── 38-despite/38-despite.mp4
     ├── 39-determine/39-determine.mp4
-    └── 40-opportunity/40-opportunity.mp4
+    ├── 40-opportunity/40-opportunity.mp4
+    └── 41-approach/41-approach.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
