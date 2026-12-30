@@ -60,6 +60,7 @@
 | 42 | beneath | /bɪˈniːθ/ | 正下方、被压着 | [episodes/42-beneath/42-beneath.mp4](episodes/42-beneath/42-beneath.mp4) |
 | 43 | withdraw | /wɪðˈdrɔː/ | 收回去、往后退 | [episodes/43-withdraw/43-withdraw.mp4](episodes/43-withdraw/43-withdraw.mp4) |
 | 44 | minus | /ˈmaɪnəs/ | 从有到少，拿走 3 个 | [episodes/44-minus/44-minus.mp4](episodes/44-minus/44-minus.mp4) |
+| 45 | nightmare | /ˈnaɪtmeər/ | 夜里吓醒的梦、噩梦 | [episodes/45-nightmare/45-nightmare.mp4](episodes/45-nightmare/45-nightmare.mp4) |
 
 ## 目录结构
 
@@ -110,7 +111,8 @@ english-words-video/
     ├── 41-approach/41-approach.mp4
     ├── 42-beneath/42-beneath.mp4
     ├── 43-withdraw/43-withdraw.mp4
-    └── 44-minus/44-minus.mp4
+    ├── 44-minus/44-minus.mp4
+    └── 45-nightmare/45-nightmare.mp4
 ```
 
 后续每期按 `episodes/期号-单词/期号-单词.mp4` 追加，并在上方表格登记一行。
@@ -171,3 +173,4 @@ english-words-video/
 | 42 beneath | seedance_2.0_fast | 9.04s | ≈762 | 基底生成较早，无角标 |
 | 43 withdraw | seedance_2.0_fast | 10.05s | 847（工具明确回报） | 基底带角标；完整成片+封面已归档 `episodes/43-withdraw/` |
 | 44 minus | seedance_2.6 | 10.03s | ≈2002 | 基底带「豆包 AI 生成」角标（合规保留，未擦除裁切）；自然女声旁白；完整成片+封面已归档 `episodes/44-minus/` |
+| 45 nightmare | seedance_2.6 | 10.03s | ≈2002 | 夜晚卧室入梦惊醒场景；基底带角标（合规保留）；自然年轻女声、紧凑 8.89s；完整成片+封面已归档 `episodes/45-nightmare/` |
